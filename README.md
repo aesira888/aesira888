@@ -1,9 +1,5 @@
 <h1 align="center">💫 About Me</h1>
 
-<p align="center">
-  <b>Data & Application Engineer</b> · passionate about data, AI, and building technology that solves real-world problems
-</p>
-
 I'm a Data & Application Engineer passionate about data, AI, and building technology that solves real-world problems. I enjoy turning complex challenges into practical solutions and continuously exploring what's possible with emerging technologies.<br><br>- I'm currently working on data-driven applications, AI workflows & automation<br>- I'm looking to collaborate on Data, AI/ML & open-source projects<br>- I'm interested in exploring scalable data systems, intelligent applications & cloud architecture<br>- I'm currently learning Advanced SQL, AWS, Data Engineering & AI Agents<br>- Ask me about SQL, Python, Data Analysis, Application Support & Automation<br>- Passion: Chess enthusiast, curious reader, and someone who loves building things from scratch.
 
 ## 🌐 Socials
